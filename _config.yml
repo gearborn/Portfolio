@@ -1,0 +1,2 @@
+# Keep working files out of the published site. _src is skipped automatically.
+exclude: [DESIGN.md, README.md]
